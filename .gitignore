@@ -1,0 +1,40 @@
+# Build output
+/build/
+/build-*/
+build-b30/
+*.o
+*.elf
+*.map
+
+# ESP-IDF dependencies and generated configuration
+managed_components/
+sdkconfig
+sdkconfig.*
+!sdkconfig.defaults
+
+# Firmware images, full flash backups and release packages
+*.bin
+*.zip
+*.tar.gz
+/release/
+/releases/
+/dist/
+
+# Generated test and image files
+*.ppm
+*.pgm
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Local secrets and environment files
+.env
+.env.*
